@@ -1,0 +1,5 @@
+Copyright (c) 2026 RM Web Solutions
+
+This project is provided for use and modification by RM Web Solutions.
+You may modify, publish and deploy this website for your own business purposes.
+Third-party fonts, if used, remain subject to their respective licenses.
